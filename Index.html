@@ -1,0 +1,887 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Junaid | Personal Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    background: #111c35;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #38bdf8;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #0f172a, #172554);
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #38bdf8;
+}
+
+.hero p {
+    color: #cbd5e1;
+    max-width: 600px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #0284c7;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #0369a1;
+}
+
+section {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 32px;
+    color: #38bdf8;
+    margin-bottom: 35px;
+}
+
+.about-box {
+    max-width: 750px;
+    margin: auto;
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.about-box p {
+    color: #cbd5e1;
+}
+
+.skills-container,
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.skill,
+.project {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.skill:hover,
+.project:hover {
+    transform: translateY(-7px);
+    background: #263750;
+}
+
+.skill h3,
+.project h3 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.skill p,
+.project p {
+    color: #cbd5e1;
+}
+
+.contact-box {
+    max-width: 550px;
+    margin: auto;
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+footer {
+    background: #080f1e;
+    text-align: center;
+    padding: 25px;
+    color: #94a3b8;
+}
+
+#themeBtn {
+    background: #38bdf8;
+    color: #0f172a;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0 6px;
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+}
+
+.light-mode {
+    background: #f1f5f9;
+    color: #0f172a;
+}
+
+.light-mode header,
+.light-mode .about-box,
+.light-mode .skill,
+.light-mode .project,
+.light-mode .contact-box {
+    background: #ffffff;
+    color: #0f172a;
+}
+
+.light-mode nav a {
+    color: #0f172a;
+}
+
+.light-mode .about-box p,
+.light-mode .skill p,
+.light-mode .project p {
+    color: #475569;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">JUNAID.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button id="themeBtn" onclick="changeTheme()">
+        Dark / Light
+    </button>
+</header>
+
+<!-- HOME SECTION -->
+
+<div class="hero" id="home">
+
+    <h1>Hello, I'm <span>Junaid</span></h1>
+
+    <p>
+        Welcome to my personal portfolio.
+        I am a passionate learner exploring
+        web development, technology and creativity.
+    </p>
+
+    <a href="#about" class="btn">Discover More</a>
+
+    <a href="#contact" class="btn">Contact Me</a>
+
+</div>
+
+<!-- ABOUT SECTION -->
+
+<section id="about">
+
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about-box">
+
+        <h3>Who Am I?</h3>
+
+        <br>
+
+        <p>
+            My name is Junaid.
+            I am interested in technology,
+            programming and creative design.
+            I enjoy learning new things
+            and building useful projects.
+        </p>
+
+        <br>
+
+        <p>
+            My goal is to become a skilled
+            web developer and create
+            meaningful digital experiences.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- SKILLS SECTION -->
+
+<section id="skills">
+
+    <h2 class="section-title">My Skills</h2>
+
+    <div class="skills-container">
+
+        <div class="skill">
+            <h3>HTML</h3>
+            <p>Building website structure.</p>
+        </div>
+
+        <div class="skill">
+            <h3>CSS</h3>
+            <p>Creating beautiful designs.</p>
+        </div>
+
+        <div class="skill">
+            <h3>JavaScript</h3>
+            <p>Making websites interactive.</p>
+        </div>
+
+        <div class="skill">
+            <h3>Graphic Design</h3>
+            <p>Creating visual content.</p>
+        </div>
+
+        <div class="skill">
+            <h3>Video Editing</h3>
+            <p>Editing creative videos.</p>
+        </div>
+
+        <div class="skill">
+            <h3>Learning</h3>
+            <p>Always improving my skills.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROJECTS SECTION -->
+
+<section id="projects">
+
+    <h2 class="section-title">My Projects</h2>
+
+    <div class="projects-container">
+
+        <div class="project">
+            <h3>Project One</h3>
+            <p>My first personal website.</p>
+        </div>
+
+        <div class="project">
+            <h3>Project Two</h3>
+            <p>A creative landing page design.</p>
+        </div>
+
+        <div class="project">
+            <h3>Project Three</h3>
+            <p>A simple responsive website.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT SECTION -->
+
+<section id="contact">
+
+    <h2 class="section-title">Contact Me</h2>
+
+    <div class="contact-box">
+
+        <h3>Let's Connect!</h3>
+
+        <p>Feel free to send me a message.</p>
+
+        <form onsubmit="sendMessage(event)">
+
+            <input type="text"
+            id="name"
+            placeholder="Your Name"
+            required>
+
+            <input type="email"
+            id="email"
+            placeholder="Your Email"
+            required>
+
+            <textarea id="message"
+            placeholder="Write your message..."
+            required></textarea>
+
+            <button class="btn" type="submit">
+                Send Message
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2026 Junaid.
+        All Rights Reserved.
+    </p>
+
+    <p>Learning Today, Building Tomorrow.</p>
+
+</footer>
+
+<script>
+
+function changeTheme() {
+    document.body.classList.toggle("light-mode");
+}
+
+function sendMessage(event) {
+
+    event.preventDefault();
+
+    let name = document.getElementById("name").value;
+
+    alert("Thank you, " + name +
+    "! Your demo message was submitted.");
+
+}
+
+</script>
+
+</body>
+  </html>
+  
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Junaid | Personal Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    background: #111c35;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #38bdf8;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #0f172a, #172554);
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #38bdf8;
+}
+
+.hero p {
+    color: #cbd5e1;
+    max-width: 600px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #0284c7;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #0369a1;
+}
+
+section {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 32px;
+    color: #38bdf8;
+    margin-bottom: 35px;
+}
+
+.about-box {
+    max-width: 750px;
+    margin: auto;
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.about-box p {
+    color: #cbd5e1;
+}
+
+.skills-container,
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.skill,
+.project {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.skill:hover,
+.project:hover {
+    transform: translateY(-7px);
+    background: #263750;
+}
+
+.skill h3,
+.project h3 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.skill p,
+.project p {
+    color: #cbd5e1;
+}
+
+.contact-box {
+    max-width: 550px;
+    margin: auto;
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+footer {
+    background: #080f1e;
+    text-align: center;
+    padding: 25px;
+    color: #94a3b8;
+}
+
+#themeBtn {
+    background: #38bdf8;
+    color: #0f172a;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0 6px;
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+}
+
+.light-mode {
+    background: #f1f5f9;
+    color: #0f172a;
+}
+
+.light-mode header,
+.light-mode .about-box,
+.light-mode .skill,
+.light-mode .project,
+.light-mode .contact-box {
+    background: #ffffff;
+    color: #0f172a;
+}
+
+.light-mode nav a {
+    color: #0f172a;
+}
+
+.light-mode .about-box p,
+.light-mode .skill p,
+.light-mode .project p {
+    color: #475569;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">JUNAID.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button id="themeBtn" onclick="changeTheme()">
+        Dark / Light
+    </button>
+</header>
+
+<!-- HOME SECTION -->
+
+<div class="hero" id="home">
+
+    <h1>Hello, I'm <span>Junaid</span></h1>
+
+    <p>
+        Welcome to my personal portfolio.
+        I am a passionate learner exploring
+        web development, technology and creativity.
+    </p>
+
+    <a href="#about" class="btn">Discover More</a>
+
+    <a href="#contact" class="btn">Contact Me</a>
+
+</div>
+
+<!-- ABOUT SECTION -->
+
+<section id="about">
+
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about-box">
+
+        <h3>Who Am I?</h3>
+
+        <br>
+
+        <p>
+            My name is Junaid.
+            I am interested in technology,
+            programming and creative design.
+            I enjoy learning new things
+            and building useful projects.
+        </p>
+
+        <br>
+
+        <p>
+            My goal is to become a skilled
+            web developer and create
+            meaningful digital experiences.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- SKILLS SECTION -->
+
+<section id="skills">
+
+    <h2 class="section-title">My Skills</h2>
+
+    <div class="skills-container">
+
+        <div class="skill">
+            <h3>HTML</h3>
+            <p>Building website structure.</p>
+        </div>
+
+        <div class="skill">
+            <h3>CSS</h3>
+            <p>Creating beautiful designs.</p>
+        </div>
+
+        <div class="skill">
+            <h3>JavaScript</h3>
+            <p>Making websites interactive.</p>
+        </div>
+
+        <div class="skill">
+            <h3>Graphic Design</h3>
+            <p>Creating visual content.</p>
+        </div>
+
+        <div class="skill">
+            <h3>Video Editing</h3>
+            <p>Editing creative videos.</p>
+        </div>
+
+        <div class="skill">
+            <h3>Learning</h3>
+            <p>Always improving my skills.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROJECTS SECTION -->
+
+<section id="projects">
+
+    <h2 class="section-title">My Projects</h2>
+
+    <div class="projects-container">
+
+        <div class="project">
+            <h3>Project One</h3>
+            <p>My first personal website.</p>
+        </div>
+
+        <div class="project">
+            <h3>Project Two</h3>
+            <p>A creative landing page design.</p>
+        </div>
+
+        <div class="project">
+            <h3>Project Three</h3>
+            <p>A simple responsive website.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT SECTION -->
+
+<section id="contact">
+
+    <h2 class="section-title">Contact Me</h2>
+
+    <div class="contact-box">
+
+        <h3>Let's Connect!</h3>
+
+        <p>Feel free to send me a message.</p>
+
+        <form onsubmit="sendMessage(event)">
+
+            <input type="text"
+            id="name"
+            placeholder="Your Name"
+            required>
+
+            <input type="email"
+            id="email"
+            placeholder="Your Email"
+            required>
+
+            <textarea id="message"
+            placeholder="Write your message..."
+            required></textarea>
+
+            <button class="btn" type="submit">
+                Send Message
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2026 Junaid.
+        All Rights Reserved.
+    </p>
+
+    <p>Learning Today, Building Tomorrow.</p>
+
+</footer>
+
+<script>
+
+function changeTheme() {
+    document.body.classList.toggle("light-mode");
+}
+
+function sendMessage(event) {
+
+    event.preventDefault();
+
+    let name = document.getElementById("name").value;
+
+    alert("Thank you, " + name +
+    "! Your demo message was submitted.");
+
+}
+
+</script>
+
+</body>
+      </html>
+  
